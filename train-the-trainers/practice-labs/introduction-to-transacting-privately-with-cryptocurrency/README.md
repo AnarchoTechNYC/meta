@@ -215,6 +215,7 @@ Popular blockchain explorers exist for different blockchain databases (or "chain
 * [Cake Wallet's Monero Block Explorer](https://monero.com/explorer) - Web-based blockchain explorer that demonstrates Monero's additional privacy features by requiring transaction secret keys before displaying transaction details.
 * [Zcash Blockchain Explorer](https://zcashexplorer.app/) ([Source code](https://github.com/nighthawk-apps/zcash-explorer)) - Similar blockchain explorer but for Zcash. Also shows popular transparent addresses with their identities, such as which transactions are made by large exchanges like Coinbase.
     * Also available as a [Tor v3 Onion service](http://zcashfgzdzxwiy7yq74uejvo2ykppu4pzgioplcvdnpmc6gcu5k6vwyd.onion/).
+* [ZecBlock](https://zecblock.com/) ([Source code](https://github.com/Kenbak/zecblock)) - Another Zcash blockchain explorer. Shows how much ZEC is held in each value pool (transparent, Sprout, Sapling, Orchard) and how much moves between them, which illustrates how much activity remains publicly visible versus shielded.
 
 Over time, all the capabilities you might expect from automatable systems are being added to blockchain ecosystem toolkits. For example, [Arkham Intelligence provides a free service to send you alerts](https://intel.arkm.com/alerts) and notifications based on activity that it can see on any of its supported (transparent) ledgers, as shown here:
 
